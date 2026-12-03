@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Sanju Singh!
 
-<!--
-**sunasing23/sunasing23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌱 Beginner Developer | Student | Learner
 
-Here are some ideas to get you started:
+## 💫 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 👩‍💻 I'm Sanju Singh.
+- 🌱 Currently learning programming.
+- 💻 Interested in web development and technology.
+- 🚀 Exploring GitHub and building my coding skills.
+- 🎯 My goal is to become a software developer.
+
+## 🛠️ Currently Learning
+
+- HTML & CSS
+- JavaScript
+- Python
+- Git & GitHub
+
+## 🌐 Find Me
+
+- GitHub: [@sunasing23](https://github.com/sunasing23)
+- 📧 Email: [sunasing23@gmail.com](mailto:sunasing23@gmail.com)
+
+---
+
+✨ *Learning step by step, growing every day!*
+💜 "Every expert was once a beginner."
